@@ -105,7 +105,42 @@ cv:
         date: "2026"
         summary: "Accepted for Oral Presentation at INTERCON 2026 (IEEE). Code available upon request."
 
+      - title: "Hiding in Plain Sight: Why Unseen Stealthy Attacks Pass as Benign in IoT and IIoT Intrusion Detection"
+        authors:
+          - "A. R. Correa Arroyo"
+          - "R. Correa Morocho"
+        publisher: "Under review"
+        date: "2026"
+
+      - title: "Check, Restart or Guess? When Grover Search Stops Beating Random Guessing on 3-SAT under Real Hardware Noise"
+        authors:
+          - "A. R. Correa Arroyo"
+          - "R. Correa Morocho"
+        publisher: "Under review"
+        date: "2026"
+
+      - title: "When Does Contextual Boosting Help Surveillance Violence Detection? A Diagnostic Study of Weapon and Proximity Cues on UCF-Crime"
+        authors:
+          - "A. R. Correa Arroyo"
+        publisher: "Under review"
+        date: "2026"
+
     Projects:
+      - name: Zero-Day Intrusion Detection for IoT and IIoT Networks
+        date: "JUL 2026 – PRESENT"
+        summary: "Leave-one-family-out evaluation with an operational evasion rate (unseen attacks accepted as benign at a fixed alarm budget) on CICIoT2023 (45M flows) and CIC IIoT 2025."
+        highlights:
+          - "Unseen floods almost never evade, while unseen reconnaissance, spoofing, brute-force and web attacks pass as benign in 12–52% of cases."
+          - "Benchmarked seven novelty scores (MSP, energy, Mahalanobis, kNN, etc.); the best lowers stealthy evasion by only 4–6 points. Traced the gap to feature-space overlap with benign traffic (Spearman ρ = 0.91 over 70 family–window pairs)."
+          - "Adding seven physical sensor readings cuts evasion of unseen spoofing from 45.2% to 29.5%; results hold under a time-ordered, deduplicated split. Under review."
+
+      - name: Noisy Grover Search vs. QAOA for 3-SAT on IBM Quantum Hardware
+        date: "2026 – PRESENT"
+        summary: "With R. Correa Morocho. Expected cost to a verified solution for random 3-SAT (4–10 variables), using exact density-matrix simulation of circuits compiled for IBM Heron and runs on ibm_fez and ibm_marrakesh."
+        highlights:
+          - "On hardware, Grover beat random guessing by 2.6×, 1.7× and 1.2× at 4, 5 and 6 variables and lost from 7 on; a one-parameter noise model reproduced all simulations."
+          - "Derived a closed-form, calibration-based rule for when one Grover iteration beats guessing; it predicted all 84 cases tested, including 16 hardware outcomes stated before running. Under review."
+
       - name: Cascade System for Context-Aware Urban Violence Detection
         date: "AUG – SEP 2026"
         summary: "Developed a three-stage cascade architecture for urban surveillance video: person tracking (YOLOv8 + ByteTrack), weapon detection (YOLOv9s on SOHAS), and temporal classification (TriPath3DNet on R3D-18)."
@@ -144,7 +179,10 @@ cv:
     Skills:
       - name: Core Technologies & Tools
         level: Advanced
-        keywords: "Python, PyTorch, TensorFlow, Keras, Hugging Face Transformers, C++, SQL, Git, Linux, LaTeX"
+        keywords: "Python, PyTorch, TensorFlow, Keras, Hugging Face Transformers, scikit-learn, Qiskit, IBM Quantum (Qiskit Runtime), C++, SQL, Git, Linux, LaTeX"
+
+      - name: Methods
+        keywords: "Neural machine translation, multilingual embeddings, topic modeling, object detection and tracking, open-set and out-of-distribution detection, noisy quantum circuit simulation, evaluation design"
 
     Languages:
       - name: Spanish
@@ -154,4 +192,4 @@ cv:
 
     Interests:
       - name: Research Interests
-        keywords: "Natural language processing, low-resource, machine translation, efficient model compression, computer vision, multimodal grounding, sample-efficient language learning"
+        keywords: "Low-resource and multilingual NLP, machine translation, morphology-aware tokenization, trustworthy ML for security and surveillance, intrusion detection, video analysis, reliable evaluation methods, quantum algorithms under realistic hardware noise"

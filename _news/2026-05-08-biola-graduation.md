@@ -18,7 +18,7 @@ tags: [Computer Science, Biola University, Academic Milestone, Undergraduate]
     <div class="col-12 col-md-8">
         <p>On May 8, 2026, I officially graduated with a <strong>Bachelor of Science in Computer Science</strong> (Data Science & Information Systems concentration, with a Minor in Biblical and Theological Studies) from <strong>Biola University</strong>. By maintaining a 3.617/4.00 GPA, I completed the rigorous four-year curriculum in just <strong>2.5 years</strong> and graduated with <strong>Cum Laude</strong> honors.</p>
         <p>Throughout my undergraduate trajectory, I was honored to receive academic recognition including the President's Scholarship, Dean's List honors, the Larry Acosta Scholarship, and the Good Shepherd Scholarship. Additionally, I participated in the prestigious William Lowell Putnam Mathematical Competition across multiple years (2023–2025), earning national recognition for my performance.</p>
-        <p>This milestone represents the foundational baseline for my ongoing doctoral studies and research career focused on deep learning optimization and machine learning theory.</p>
+        <p>This milestone represents the foundation for my graduate studies and research career in low-resource NLP and trustworthy machine learning.</p>
     </div>
 </div>
 
