@@ -35,7 +35,7 @@ My research interests include:
 - Quantum algorithms under realistic hardware noise
 - Cross-cultural and multilingual information systems
 
-I am currently a Student Research Assistant at the **Media & Information Interaction Group**, **Idiap Research Institute** (remote), working on a cross-cultural study of podcasts for well-being information dissemination. Independently, I work on neural machine translation and tokenization for agglutinative low-resource languages such as Quechua and Aymara, and, with Dr. Reucher Correa Morocho (Universidad Nacional de Piura), on zero-day intrusion detection and noisy quantum search. Three of these papers are currently under review.
+I currently collaborate with **Dr. Elena Epure** (Idiap Research Institute) on a cross-cultural study of podcasts for well-being information dissemination. Independently, I work on neural machine translation and tokenization for agglutinative low-resource languages such as Quechua and Aymara, and, with Dr. Reucher Correa Morocho (Universidad Nacional de Piura), on zero-day intrusion detection and noisy quantum search. Three of these papers are currently under review.
 
 I hold a B.S. in Computer Science (Data Science & Information Systems) from **Biola University**, where I graduated _Cum Laude_ at age 19 after completing the four-year curriculum in 2.5 years.
 

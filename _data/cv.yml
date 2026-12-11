@@ -24,7 +24,7 @@ cv:
         url: https://www.biola.edu/degrees/u/computer-science-bs
         area: Computer Science (Data Science & Information Systems)
         studyType: B.S. in Computer Science
-        date: "AUG 2023 – DEC 2025"
+        date: "AUG 2023<br>– DEC 2025"
         score: "3.617 / 4.00 (Cum Laude)"
         summary: "Minor in Biblical and Theological Studies.<br>Completed a 4-year Bachelor of Science curriculum in 2.5 years (graduated at age 19).<br><br><strong>Honors:</strong> President's Scholarship, Dean's List (SEP 2024 – DEC 2025), Larry Acosta Scholarship, Good Shepherd Scholarship.<br><br><strong>William Lowell Putnam Mathematical Competition:</strong> Participated in 2023, 2024, and 2025; scored 3 points in first-time participation (2023), recognized in official university news."
         courses:
@@ -36,11 +36,11 @@ cv:
           - Advanced Topics in Mathematics
 
     Experience:
-      - company: Idiap Research Institute
-        position: Student Research Assistant (Remote)
-        location: Switzerland (Remote)
-        date: "AUG 2026 – PRESENT"
-        summary: "Media & Information Interaction Group — Project: A Cross-Cultural Study of Podcasts for Well-Being Information Dissemination. Research collaboration supervised by Dr. Elena Epure; no formal institutional affiliation."
+      - company: "Research collaboration with Dr. Elena Epure (Idiap Research Institute)"
+        position: Research Collaborator
+        location: Remote
+        date: "AUG 2026<br>– PRESENT"
+        summary: "Project: A Cross-Cultural Study of Podcasts for Well-Being Information Dissemination."
         highlights:
           - "Conducted literature review on topic modeling and evaluation methods."
           - "Performed data preparation, processing, and data engineering for a multilingual podcast corpus."
@@ -50,7 +50,7 @@ cv:
       - company: Runasimi-MT Project
         position: Independent Researcher
         location: Peru (Remote)
-        date: "MAY 2026 – PRESENT"
+        date: "MAY 2026<br>– PRESENT"
         summary: "Neural Machine Translation for Agglutinative Low-Resource Languages (Quechua, Aymara). Code: https://github.com/asafcorrea/Runasimi-MT"
         highlights:
           - "**Runasimi-MT:** Fine-tuned NLLB-200-distilled-600M on Spanish-Quechua/Aymara corpora (chrF++ 42.68 and 43.10); see Publications."
@@ -59,7 +59,7 @@ cv:
       - company: Biola University
         position: "Undergraduate Research: Secure Gait Recognition System"
         location: La Mirada, CA, USA
-        date: "SEP – DEC 2025"
+        date: "SEP<br>– DEC 2025"
         summary: "Advisor: Dr. Wonjun Lee"
         highlights:
           - "Collaborated in a team of three to develop a biometric security system using Spatial-Temporal Graph Convolutional Networks (ST-GCN), analyzing adversarial resilience against spoofing and replay attacks via MediaPipe skeletal data."
@@ -67,7 +67,7 @@ cv:
       - company: Biola University
         position: "Undergraduate Research: NLP for Low-Resource Dialects"
         location: La Mirada, CA, USA
-        date: "JAN – DEC 2025"
+        date: "JAN<br>– DEC 2025"
         summary: "Advisor: Dr. Yohan Lee, Dean"
         highlights:
           - "Designed matrix encodings for bilingual text pairs targeting Peruvian Spanish medical dialects; validated translation outputs in TensorFlow, addressing colloquialism and emotional-accuracy challenges in healthcare interpretation."
@@ -75,7 +75,7 @@ cv:
       - company: Biola University
         position: "Undergraduate Research: LLMs for Stock-Keeping-Unit Generation"
         location: La Mirada, CA, USA
-        date: "JAN – MAY 2025"
+        date: "JAN<br>– MAY 2025"
         summary: "Advisor: Dr. Shieu-Hong Lin"
         highlights:
           - "Fine-tuned Transformer models for automated inventory description generation; designed exact-match and edit-distance evaluation protocols, optimizing for low-resource inference environments."
@@ -83,7 +83,7 @@ cv:
       - company: Biola University
         position: Teaching Assistant
         location: La Mirada, CA, USA
-        date: "JAN – DEC 2025"
+        date: "JAN<br>– DEC 2025"
         summary: "Department of Computer Science"
         highlights:
           - "TA for Nature of Computing, Data Structures, and Programming Languages; mentored students on algorithms and debugging, and assisted in grading technical assignments."
@@ -91,10 +91,19 @@ cv:
       - company: Biola Cybersecurity Club
         position: Founder & President
         location: La Mirada, CA, USA
-        date: "JAN – DEC 2025"
+        date: "JAN<br>– DEC 2025"
         summary: "Leadership & Teaching Experience"
         highlights:
           - "Joined as an National Cyber League participant (Fall 2023); led the team (Spring 2025) and formalized the club (Fall 2025); organized weekly workshops and established a mentorship pipeline."
+
+      - company: "Parlamento Joven 2026 (Youth Parliament), Congress of the Republic of Peru"
+        position: "Youth Deputy, Regional Bicameral Plenary"
+        location: Piura, Peru
+        date: "OCT 2026"
+        summary: "Selected on academic merit after training on parliamentary procedure and Peru's newly restored bicameral Congress."
+        highlights:
+          - "Chaired the drafting committee of the Democracia group."
+          - "Supported the group's minority legislative proposal, presented to the plenary."
 
     Publications:
       - title: "Fine-Tuning a 600M NLLB-200 Model for Low-Resource Spanish-Quechua Machine Translation"
@@ -127,7 +136,7 @@ cv:
 
     Projects:
       - name: Zero-Day Intrusion Detection for IoT and IIoT Networks
-        date: "JUL 2026 – PRESENT"
+        date: "JUL 2026<br>– PRESENT"
         summary: "Leave-one-family-out evaluation with an operational evasion rate (unseen attacks accepted as benign at a fixed alarm budget) on CICIoT2023 (45M flows) and CIC IIoT 2025."
         highlights:
           - "Unseen floods almost never evade, while unseen reconnaissance, spoofing, brute-force and web attacks pass as benign in 12–52% of cases."
@@ -135,14 +144,14 @@ cv:
           - "Adding seven physical sensor readings cuts evasion of unseen spoofing from 45.2% to 29.5%; results hold under a time-ordered, deduplicated split. Under review at CyberAIS 2027."
 
       - name: Noisy Grover Search vs. QAOA for 3-SAT on IBM Quantum Hardware
-        date: "2026 – PRESENT"
+        date: "NOV<br>– DEC 2026"
         summary: "With R. Correa Morocho. Expected cost to a verified solution for random 3-SAT (4–10 variables), using exact density-matrix simulation of circuits compiled for IBM Heron and runs on ibm_fez and ibm_marrakesh."
         highlights:
           - "On hardware, Grover beat random guessing by 2.6×, 1.7× and 1.2× at 4, 5 and 6 variables and lost from 7 on; a one-parameter noise model reproduced all simulations."
           - "Derived a closed-form, calibration-based rule for when one Grover iteration beats guessing; it predicted all 84 cases tested, including 16 hardware outcomes stated before running. Under review at QAIO 2027."
 
       - name: Context-Aware Violence Detection in Urban Surveillance Video
-        date: "AUG – NOV 2026"
+        date: "AUG<br>– NOV 2026"
         summary: "Cascade pipeline combining person tracking (YOLOv8 + ByteTrack), weapon detection (YOLOv9s) and temporal violence classification (TriPath3DNet), with a bounded score boost from weapon and proximity cues. Code available upon request."
         highlights:
           - "Diagnostic evaluation on 290 held-out UCF-Crime videos: recall rose from 0.714 to 0.893 with no extra false alarms, but an audit showed the gain was a threshold effect, not a contribution of the cues."
@@ -156,17 +165,17 @@ cv:
 
       - title: "Dean's List"
         awarder: "Biola University"
-        date: "2024 – 2025"
+        date: "2024<br>– 2025"
         summary: "Recognized continuously across academic terms for high scholastic achievement."
 
       - title: "Academic & Institutional Scholarships"
         awarder: "Biola University"
-        date: "2023 – 2025"
+        date: "2023<br>– 2025"
         summary: "Recipient of the President's Academic Scholarship (merit-based excellence), The Good Shepherd Scholarship (STEM vocational leadership), and the Larry Acosta Scholarship (community engagement)."
 
       - title: "William Lowell Putnam Mathematical Competition"
         awarder: "Mathematical Association of America (MAA)"
-        date: "2023 – 2025"
+        date: "2023<br>– 2025"
         summary: "Official participant in 2023, 2024, and 2025. Scored 3 points in first-time participation (2023); recognized in university news."
 
     Skills:
