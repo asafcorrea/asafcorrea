@@ -1,12 +1,12 @@
 ---
 layout: page
 title: "Runasimi-MT: Spanish–Quechua NMT"
-description: "Fine-tuning NLLB-200 for low-resource Andean languages."
+description: "Fine-tuning NLLB-200 for low-resource Andean languages (IEEE INTERCON 2026)."
 # img: assets/img/runasimi-preview.jpg
 redirect: https://github.com/asafcorrea/Runasimi-MT
 github: https://github.com/asafcorrea/Runasimi-MT
-importance: 1
-category: work
+importance: 2
+category: research
 related_publications: true
 ---
 
