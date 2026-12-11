@@ -40,7 +40,7 @@ cv:
         position: Student Research Assistant (Remote)
         location: Switzerland (Remote)
         date: "AUG 2026 – PRESENT"
-        summary: "Media & Information Interaction Group — Project: A Cross-Cultural Study of Podcasts for Well-Being Information Dissemination."
+        summary: "Media & Information Interaction Group — Project: A Cross-Cultural Study of Podcasts for Well-Being Information Dissemination. Research collaboration supervised by Dr. Elena Epure; no formal institutional affiliation."
         highlights:
           - "Conducted literature review on topic modeling and evaluation methods."
           - "Performed data preparation, processing, and data engineering for a multilingual podcast corpus."
@@ -50,8 +50,8 @@ cv:
       - company: Runasimi-MT Project
         position: Independent Researcher
         location: Peru (Remote)
-        date: "2026 – PRESENT"
-        summary: "Neural Machine Translation for Agglutinative Low-Resource Languages (Quechua, Aymara)."
+        date: "MAY 2026 – PRESENT"
+        summary: "Neural Machine Translation for Agglutinative Low-Resource Languages (Quechua, Aymara). Code: https://github.com/asafcorrea/Runasimi-MT"
         highlights:
           - "**Runasimi-MT:** Fine-tuned NLLB-200-distilled-600M on Spanish-Quechua/Aymara corpora (chrF++ 42.68 and 43.10); see Publications."
           - "**Morphology-Aware Tokenization for Agglutinative NMT (In Progress):** Designing a Quechua/Aymara-specific subword tokenizer to address suffix-boundary fragmentation limiting the Runasimi-MT results. Code available upon request."
@@ -105,20 +105,48 @@ cv:
         date: "2026"
         summary: "Accepted for Oral Presentation at INTERCON 2026 (IEEE). Code available upon request."
 
-    Projects:
-      - name: Cascade System for Context-Aware Urban Violence Detection
-        date: "AUG – SEP 2026"
-        summary: "Developed a three-stage cascade architecture for urban surveillance video: person tracking (YOLOv8 + ByteTrack), weapon detection (YOLOv9s on SOHAS), and temporal classification (TriPath3DNet on R3D-18)."
-        highlights:
-          - "Designed a bounded additive boost mechanism for contextual support variables (weapon presence, proximity) calibrated via constrained search, avoiding overfitting observed in a prior higher-freedom formulation."
-          - "Built with PyTorch and Google Colab, with a focus on computational feasibility for edge deployment."
+      - title: "Hiding in Plain Sight: Why Unseen Stealthy Attacks Pass as Benign in IoT and IIoT Intrusion Detection"
+        authors:
+          - "A. R. Correa Arroyo"
+          - "R. Correa Morocho"
+        publisher: "Under review, CyberAIS 2027"
+        date: "2026"
 
-      - name: Network Intrusion Detection with Hybrid CNN-LSTM and Autoencoder
-        date: "JUL 2026"
-        summary: "Designed a multi-class intrusion detection system on CICIoT23 (5.5M training rows) combining an LSTM autoencoder for unsupervised anomaly detection and a hybrid CNN-LSTM classifier for 34 attack classes."
+      - title: "Check, Restart or Guess? When Grover Search Stops Beating Random Guessing on 3-SAT under Real Hardware Noise"
+        authors:
+          - "A. R. Correa Arroyo"
+          - "R. Correa Morocho"
+        publisher: "Under review, QAIO 2027 (workshop at ICAART 2027)"
+        date: "2026"
+
+      - title: "When Does Contextual Boosting Help Surveillance Violence Detection? A Diagnostic Study of Weapon and Proximity Cues on UCF-Crime"
+        authors:
+          - "A. R. Correa Arroyo"
+        publisher: "Under review, VISAPP 2027"
+        date: "2026"
+
+    Projects:
+      - name: Zero-Day Intrusion Detection for IoT and IIoT Networks
+        date: "JUL 2026 – PRESENT"
+        summary: "Leave-one-family-out evaluation with an operational evasion rate (unseen attacks accepted as benign at a fixed alarm budget) on CICIoT2023 (45M flows) and CIC IIoT 2025."
         highlights:
-          - "Implemented streaming feature scaling and chunk-based data pipelines to handle large-scale datasets within memory constraints."
-          - "Explored sparsity techniques on dense layers and identified the need for structural compaction to achieve actual model size reduction, using TensorFlow/Keras and Google Colab."
+          - "Unseen floods almost never evade, while unseen reconnaissance, spoofing, brute-force and web attacks pass as benign in 12–52% of cases."
+          - "Benchmarked seven novelty scores (MSP, energy, Mahalanobis, kNN, etc.); the best lowers stealthy evasion by only 4–6 points. Traced the gap to feature-space overlap with benign traffic (Spearman ρ = 0.91 over 70 family–window pairs)."
+          - "Adding seven physical sensor readings cuts evasion of unseen spoofing from 45.2% to 29.5%; results hold under a time-ordered, deduplicated split. Under review at CyberAIS 2027."
+
+      - name: Noisy Grover Search vs. QAOA for 3-SAT on IBM Quantum Hardware
+        date: "2026 – PRESENT"
+        summary: "With R. Correa Morocho. Expected cost to a verified solution for random 3-SAT (4–10 variables), using exact density-matrix simulation of circuits compiled for IBM Heron and runs on ibm_fez and ibm_marrakesh."
+        highlights:
+          - "On hardware, Grover beat random guessing by 2.6×, 1.7× and 1.2× at 4, 5 and 6 variables and lost from 7 on; a one-parameter noise model reproduced all simulations."
+          - "Derived a closed-form, calibration-based rule for when one Grover iteration beats guessing; it predicted all 84 cases tested, including 16 hardware outcomes stated before running. Under review at QAIO 2027."
+
+      - name: Context-Aware Violence Detection in Urban Surveillance Video
+        date: "AUG – NOV 2026"
+        summary: "Cascade pipeline combining person tracking (YOLOv8 + ByteTrack), weapon detection (YOLOv9s) and temporal violence classification (TriPath3DNet), with a bounded score boost from weapon and proximity cues. Code available upon request."
+        highlights:
+          - "Diagnostic evaluation on 290 held-out UCF-Crime videos: recall rose from 0.714 to 0.893 with no extra false alarms, but an audit showed the gain was a threshold effect, not a contribution of the cues."
+          - "Proposed three audit checks for cue-fusion claims. Under review at VISAPP 2027."
 
     Awards:
       - title: "Cum Laude Graduation Honors"
@@ -144,7 +172,10 @@ cv:
     Skills:
       - name: Core Technologies & Tools
         level: Advanced
-        keywords: "Python, PyTorch, TensorFlow, Keras, Hugging Face Transformers, C++, SQL, Git, Linux, LaTeX"
+        keywords: "Python, PyTorch, TensorFlow, Keras, Hugging Face Transformers, scikit-learn, Qiskit, IBM Quantum (Qiskit Runtime), C++, SQL, Git, Linux, LaTeX"
+
+      - name: Methods
+        keywords: "Neural machine translation, multilingual embeddings, topic modeling, object detection and tracking, open-set and out-of-distribution detection, noisy quantum circuit simulation, evaluation design"
 
     Languages:
       - name: Spanish
@@ -154,4 +185,4 @@ cv:
 
     Interests:
       - name: Research Interests
-        keywords: "Natural language processing, low-resource, machine translation, efficient model compression, computer vision, multimodal grounding, sample-efficient language learning"
+        keywords: "Low-resource and multilingual NLP, machine translation, morphology-aware tokenization, trustworthy ML for security and surveillance, intrusion detection, video analysis, reliable evaluation methods, quantum algorithms under realistic hardware noise"
