@@ -97,13 +97,13 @@ cv:
           - "Joined as an National Cyber League participant (Fall 2023); led the team (Spring 2025) and formalized the club (Fall 2025); organized weekly workshops and established a mentorship pipeline."
 
       - company: "Parlamento Joven 2026 (Youth Parliament), Congress of the Republic of Peru"
-        position: "Youth Parliamentarian, Regional Bicameral Plenary"
+        position: "Youth Deputy, Regional Bicameral Plenary"
         location: Piura, Peru
         date: "OCT 2026"
         summary: "Selected on academic merit after training on parliamentary procedure and Peru's newly restored bicameral Congress."
         highlights:
-          - "Chaired the drafting committee of the Democracia group, which drafted a legislative proposal."
-          - "When the group split 7–5, backed the minority report, presented to the plenary alongside the majority proposal."
+          - "Chaired the drafting committee of the Democracia group."
+          - "Supported the group's minority legislative proposal, presented to the plenary."
 
     Publications:
       - title: "Fine-Tuning a 600M NLLB-200 Model for Low-Resource Spanish-Quechua Machine Translation"
