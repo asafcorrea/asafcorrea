@@ -4,7 +4,7 @@ title: "Parlamento Joven 2026: Regional Bicameral Plenary in Piura"
 date: 2026-10-23
 inline: false
 related_posts: false
-description: "Youth Deputy at the Youth Parliament of the Congress of Peru, chairing the drafting committee of the Democracia group."
+description: "Youth Deputy at the Youth Parliament of the Congress of Peru, member of the Democracia group and chair of the drafting committee."
 tags: [Civic Engagement, Leadership, Peru]
 ---
 
@@ -19,5 +19,5 @@ On October 22–23, 2026, I took part in the **Regional Bicameral Plenary of Par
 Republic of Peru, held at the Universidad de Piura. Participants are selected on academic merit after training on parliamentary procedure and on Peru's
 newly restored two-chamber Congress, with a Chamber of Deputies and a Senate.
 
-As a **Youth Deputy**, I chaired the **drafting committee of the Democracia group** and supported the group's minority legislative proposal, which was
+As a **Youth Deputy** and member of the **Democracia group**, I chaired the **drafting committee** and supported the minority legislative proposal
 presented to the plenary.
